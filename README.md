@@ -11,3 +11,5 @@ Package a file into a standalone executable that writes its bytes as uppercase h
 The Ubuntu build targets 26.10 and uses the build machine's architecture. The executable writes two hex digits per byte, without separators or a trailing newline, then exits.
 
 See the [Ubuntu build and test guide](platform/20261204-0905-ubuntu/docs/build.md) for prerequisites and validation.
+
+For USART1 extraction on the NUCLEO-U3C5ZI-Q, see the [board build and capture guide](platform/20261204-1112-nucleo-u3c5zi-q-usart1/docs/build.md).
