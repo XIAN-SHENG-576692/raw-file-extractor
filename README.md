@@ -1,6 +1,6 @@
 # Raw File Extractor
 
-Package a file into a standalone executable that writes its bytes as uppercase hexadecimal.
+Package a file into a standalone executable that writes its bytes as uppercase hexadecimal or raw bytes, depending on the platform.
 
 ```sh
 ./platform/20261204-0905-ubuntu/setup/init-dev-ubuntu.sh
@@ -12,4 +12,7 @@ The Ubuntu build targets 26.10 and uses the build machine's architecture. The ex
 
 See the [Ubuntu build and test guide](platform/20261204-0905-ubuntu/docs/build.md) for prerequisites and validation.
 
-For USART1 extraction on the NUCLEO-U3C5ZI-Q, see the [board build and capture guide](platform/20261204-1112-nucleo-u3c5zi-q-usart1-uppercase-hex/docs/build.md).
+NUCLEO-U3C5ZI-Q build and capture guides
+
+- [USART1 uppercase hexadecimal](platform/20261204-1112-nucleo-u3c5zi-q-usart1-uppercase-hex/docs/build.md)
+- [USART2 raw bytes](platform/20261204-1112-nucleo-u3c5zi-q-usart2-bytes/docs/build.md)
