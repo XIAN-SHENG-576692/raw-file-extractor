@@ -3,7 +3,7 @@
 On Ubuntu, install GNU Arm tools and fetch the pinned CMSIS headers, then build and check the ELF.
 
 ```sh
-board=20261204-1112-nucleo-u3c5zi-q-usart1
+board=20261204-1112-nucleo-u3c5zi-q-usart1-uppercase-hex
 ./platform/$board/setup/init-dev-ubuntu.sh
 ./build.sh "$board" path/to/input.bin
 ./platform/$board/tools/test.sh
